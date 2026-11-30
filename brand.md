@@ -323,6 +323,7 @@ Sunday service, September 20, 2026 (2000 px web copies; the full-size originals 
 | 19 Sep 2026 | First decisions: one red, cream and ink, voice rules |
 | 1 Oct 2026 | Shape: corners, shadows, interface patterns |
 | 20 Nov 2026 | Discipleship Groups ministry look: Jacksonville map ground, red circle J lockup; logo and map cards (Adam) |
+| 29 Nov 2026 | Approved finals for every upcoming campaign added to `Graphics/` (the images scheduled in Journey Command): new folders 72 Hour Fast, Cocoa & Carols, Discipleship Groups, Leadership School, NT Reading in a Day, Prayer Nights, Vision Sunday; more in Baptism, Food Pantry, Encounter Nights, Family Day Advent and others; Meta Ads approved C carousel (Adam) |
 | 20 Nov 2026 | Title font: Schibsted Grotesk 900 replaces Bricolage Grotesque everywhere (tokens, templates, components, skill, design system) (Adam) |
 | 2 Oct 2026 | New look: Bricolage Grotesque, red not italic, social system, heavy J |
 | 16 Nov 2026 | Gold-standard examples, a template for every size, motion and loop rules, check before handoff |
