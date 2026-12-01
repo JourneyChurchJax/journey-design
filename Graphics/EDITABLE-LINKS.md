@@ -8,7 +8,7 @@ Every graphic in `Graphics/` is a flat export. To change words, crops or photos,
 | 72-Hour Fast | https://claude.ai/artifact/9FHy17GbsaFy1zXFBpXNHK (the form header is HTML: Form-Header.html) | Wed Jan 20 to Sat Jan 23, 2027 |
 | Arise & Build Offering | HTML builds in `uploads/Arise and Build/build/` (not in git) | Sun Feb 21, 2027, 9:00 & 11:00 AM |
 | Business Meeting | cover.html in ~/Developer/journey-business-meeting | Wed Feb 17, 2027, 6:00 PM |
-| Child Dedications | https://claude.ai/artifact/UqqvhRgRTWNAMFEdbQ52Es (exports in Journey Command only) | Sun Feb 21, 2027, 11:00 AM |
+| Child Dedications | https://claude.ai/artifact/UqqvhRgRTWNAMFEdbQ52Es (Facebook event cover board in Graphics/Child Dedications/; other exports in Journey Command) | Sun Feb 21, 2027, 11:00 AM |
 | Christmas Eve + Love Has Come | https://claude.ai/artifact/UFKgviVhg8SLDBkfnavq9u | Thu Dec 24, 3:30 & 5:00 PM |
 | Cocoa & Carols | https://claude.ai/artifact/AdPcuDCsQHGXNQNTDf9qDL | Fri Dec 11, 5:00 PM |
 | Discipleship Groups | https://claude.ai/artifact/JBSgbydxL1mdzFYxjvwd9Z | Sat Jan 30, 9:30 AM; Sun Feb 7, 2027 |
