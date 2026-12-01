@@ -28,3 +28,4 @@ Every graphic in `Graphics/` is a flat export. To change words, crops or photos,
 
 Campaign looks that differ from the house red: 72-Hour Fast, NT Reading and Prayer Nights use navy, cream and sky blue #7FB8F0 with Fraunces; Food Pantry uses Figtree on deep green; Family Day uses the HomeFront blueprint navy and coral; Leadership School uses Montserrat 900 italic on black; Arise & Build uses Coolvetica on blue over the Jacksonville map; JCJW uses the series painting with Six Caps.
 | Christmas Day post (Dec 25) | https://claude.ai/artifact/QpwY6QcF21rWKLbyjo5MnR (board: Stacked, red) | Fri Dec 25 |
+| Baptism undated event image (PCO, all baptism dates) | https://claude.ai/artifact/4sNRk3atVhgePwhe2wS9CX | undated |
