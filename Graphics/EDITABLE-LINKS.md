@@ -4,7 +4,7 @@ Every graphic in `Graphics/` is a flat export. To change words, crops or photos,
 
 | Campaign | Editable source | Dates (start times only) |
 |---|---|---|
-| 21 Days of Prayer & Fasting | https://claude.ai/artifact/WoddTikA5Wd85WtPUD6Efs | Sun Jan 3 to Sat Jan 23, 2027 |
+| 21 Days of Prayer & Fasting | https://claude.ai/artifact/WoddTikA5Wd85WtPUD6Efs (board "MAIN GRAPHIC"). **Main image: `Graphics/21 Days of Prayer/21days-main-1920x1080.png`** (Adam, 3 Dec) | Sun Jan 3 to Sat Jan 23, 2027 |
 | 72-Hour Fast | https://claude.ai/artifact/9FHy17GbsaFy1zXFBpXNHK (the form header is HTML: Form-Header.html) | Wed Jan 20 to Sat Jan 23, 2027 |
 | Arise & Build Offering | HTML builds in `uploads/Arise and Build/build/` (not in git) | Sun Feb 21, 2027, 9:00 & 11:00 AM |
 | Business Meeting | cover.html in ~/Developer/journey-business-meeting | Wed Feb 17, 2027, 6:00 PM |
