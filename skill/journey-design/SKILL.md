@@ -71,7 +71,7 @@ The main pieces in DS:
 | `series/<slug>/` | Each sermon series package. |
 | `events/<slug>/` | Each event's skin and cards. `events/logistics-block.html` is the When / Where block. |
 | `projects/` | Arise & Build and how a project graphic works. |
-| `Graphics/<Name>/` | Finished, approved work. Match these when making something new for the same ministry, series or event. |
+| `Graphics/<Name>/` | Finished, approved work. Match these when making something new for the same ministry, series or event. **If the folder has a README naming a main image, or a file with `main` in its name, that is THE marketing image for that series or event: pull it first and use it as is** (for example `Graphics/Jesus' Church Jesus' Way/jcjw-main-1920x1080.png`). |
 
 ### Finished design artifacts on claude.ai (the shared Main folder)
 
@@ -101,7 +101,7 @@ Never fill in a missing fact yourself. Leave a clearly marked blank like `[DATE:
 
 **Update the Social Media Calendar every time.** Each post, campaign or date you design or change gets logged on Journey's social media calendar (https://claude.ai/artifact/MZGzzaHhuajHQ9kzLWr7NT, Journey Church team workspace): date, platform, piece, campaign and level, status (Idea → Drafted → Needs Adam → Approved → Scheduled → Posted) and the asset link. Add new posts, move changed ones, never delete. Nothing is marked Approved, scheduled or posted without Adam's yes.
 
-Then check whether that ministry, series or event already has a folder in DS and finished work in `DS/Graphics/`. If it does, open them and match that look. If it doesn't, say so and use the main Journey look.
+Then check whether that ministry, series or event already has a folder in DS and finished work in `DS/Graphics/`. If it does, open them and match that look. Read the folder's README first: when it names a main image (or a file has `main` in its name), that image is what anyone pulling art for that series or event gets, in every size, before anything else. If it doesn't, say so and use the main Journey look.
 
 ## Step 2: build it
 

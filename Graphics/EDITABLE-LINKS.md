@@ -4,7 +4,7 @@ Every graphic in `Graphics/` is a flat export. To change words, crops or photos,
 
 | Campaign | Editable source | Dates (start times only) |
 |---|---|---|
-| 21 Days of Prayer & Fasting | https://claude.ai/artifact/WoddTikA5Wd85WtPUD6Efs | Sun Jan 3 to Sat Jan 23, 2027 |
+| 21 Days of Prayer & Fasting | https://claude.ai/artifact/WoddTikA5Wd85WtPUD6Efs (board "MAIN GRAPHIC"). **Main image: `Graphics/21 Days of Prayer/21days-main-1920x1080.png`** (Adam, 3 Dec) | Sun Jan 3 to Sat Jan 23, 2027 |
 | 72-Hour Fast | https://claude.ai/artifact/9FHy17GbsaFy1zXFBpXNHK (the form header is HTML: Form-Header.html) | Wed Jan 20 to Sat Jan 23, 2027 |
 | Arise & Build Offering | HTML builds in `uploads/Arise and Build/build/` (not in git) | Sun Feb 21, 2027, 9:00 & 11:00 AM |
 | Business Meeting | cover.html in ~/Developer/journey-business-meeting | Wed Feb 17, 2027, 6:00 PM |
@@ -18,7 +18,7 @@ Every graphic in `Graphics/` is a flat export. To change words, crops or photos,
 | Good Work | https://claude.ai/artifact/FRytwocoC5ERnotKFAtgU3 | Tue Dec 1, 6:30 PM |
 | Healing Room | https://claude.ai/artifact/LkRuB6a1n3WXeWwqHWJYLZ | Wed Dec 2, 7:00 PM |
 | JC Connect | https://claude.ai/artifact/8D8GP9GLghXVn2CNcp6CSe | Sun Feb 7, 2027, 9:00 AM |
-| Jesus' Church, Jesus' Way / Vision Sunday | https://claude.ai/artifact/UZimQHNSFNq8B4o5x6XBva (series look: BabSGQ8L8Doi48EjymYL1V) | Sun Jan 3, 2027, 9:00 & 11:00 AM |
+| Jesus' Church, Jesus' Way / Vision Sunday | https://claude.ai/artifact/UZimQHNSFNq8B4o5x6XBva (series look: BabSGQ8L8Doi48EjymYL1V). **Main image for all marketing: `Graphics/Jesus' Church Jesus' Way/jcjw-main-1920x1080.png`** (Adam, 3 Dec) | Sun Jan 3, 2027, 9:00 & 11:00 AM |
 | Leadership School | HTML in ~/Developer/journey-leadership-school-carousel-v2 | Tue Jan 19, 2027, 6:30 PM |
 | Meta ads | https://claude.ai/artifact/M33Uvd9r8aERTGPhNC5V9U | ongoing |
 | NT Reading in a Day | https://claude.ai/artifact/FpyrZsZa4iAsqaag2ZBAt8 | Fri Jan 22, 2027, 6:00 AM |
