@@ -93,7 +93,7 @@ The brand's own summary: **like a friend over coffee.**
 
 **Never invent.** Not a statistic, not a quote, not a testimonial, not a Scripture reference. Confirm every date and number against a live system — Planning Center or the live site — never a document and never memory. "A wrong dollar amount on a giving graphic is worse than no graphic."
 
-**Copy shape on a graphic.** The eyebrow names the moment. The headline says it in one human sentence. The body adds a fact only if there is one. Every headline carries one red word or short phrase, same weight as the rest and not italic, and it is the emotional beat, never "the," "and" or "of." Social graphics have no eyebrow (Oct 2026).
+**Copy shape on a graphic.** The eyebrow names the moment. The headline is the plain title: the event's real name, or the plain action or topic, never a clever line (Adam, 29 Dec 2026). The body adds a fact only if there is one. Every headline carries one red word or short phrase, same weight as the rest and not italic, and it is the part of the name that matters most, never "the," "and" or "of." Social graphics have no eyebrow (Oct 2026).
 
 **Who owns copy.** Adam. Headlines in the brand guide are labelled placeholder shapes, not approved copy.
 

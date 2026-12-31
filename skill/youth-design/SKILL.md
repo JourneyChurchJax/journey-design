@@ -97,7 +97,8 @@ Never fill in a missing fact yourself. Leave a clearly marked blank like `[DATE:
 - Times: `Sundays 9:00 & 11:00 AM`. Dates: `Sun Oct 12 · 6 PM`.
 - Never use: blessed, anointed, season of, powerful, breakthrough, intercede, "pursue God's presence," "stand in unity," "come ready to respond," or "encounter" as filler.
 - Test: if the sentence could come from any church email in the country, rewrite it.
-- On a graphic: the eyebrow names the moment, the headline says it in one human sentence, and exactly one word in the headline is italic and red. That word is the emotional beat, never "the," "and" or "of."
+- **The title says exactly what it is** (Adam, 29 Dec 2026): the biggest words are the event's real name, or the plain action or topic, never a clever line. "72 Hours of Prayer and Fasting," not "It starts Wednesday." Every graphic, story, carousel slide and caption opening. Date, start time and next step go under it.
+- On a graphic: the eyebrow names the moment, that plain title is the headline, and exactly one word in the headline is italic and red. That word is the one that matters most in the name, never "the," "and" or "of."
 - Never invent a statistic, quote, testimonial, name, date or Scripture reference.
 
 ## Color: cream, ink, one red

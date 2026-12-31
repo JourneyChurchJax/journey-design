@@ -29,7 +29,8 @@
 - Service times use an ampersand: `Sundays 9:00 & 11:00 AM`. Dates on graphics read `Sun Oct 12 · 6 PM` (middle dot separates label and value); lists and The Weekly use `Sun Feb 14 · 9:00 AM`. **Promos give start times only** (Adam, 19 Nov 2026): never an end time or how long it runs, on graphics, posts, emails or slides. Where a range is truly needed outside a promo (a volunteer schedule), it takes a plain hyphen (10:00 AM-12:00 PM), the one allowed dash.
 - Words we don't use: blessed, anointed, season of, powerful, breakthrough, intercede, "pursue God's presence," "stand in unity," "come ready to respond," and "encounter" as filler.
 - **The test:** if the sentence could be lifted from any church email in the country, rewrite it.
-- On a graphic: the headline says it in one human sentence, set big, and one word or short phrase in it is red. That is the emotional beat, never "the," "and" or "of." The red is the same weight as the rest, not italic (Oct 2026).
+- **The title says exactly what it is** (Adam, 29 Dec 2026). The main thing is the main thing: the biggest words on a graphic are the event's real name, or the plain action or topic. Never a clever or poetic line. "72 Hours of Prayer and Fasting," not "It starts Wednesday." "Encounter & Baptisms Night," not "Saturday night, we finish together." "Sign up for a prayer block," not "Hours are still open." This covers every graphic, story, carousel slide and the first line of the caption. Date, start time and next step go under the title.
+- On a graphic: that plain title is set big, and one word or short phrase in it is red: the words that matter most in the name, never "the," "and" or "of." The red is the same weight as the rest, not italic (Oct 2026).
 
 ## Color
 Cream, white, ink, and **one** red.
@@ -211,6 +212,7 @@ Run this on every graphic, slide, card and video before it goes to Adam. Any "no
 7. **A real photo** (ours preferred, others fine), full color, with consent where kids show. No AI people.
 8. **Rotation.** Not the same layout or band color as the last post.
 9. **Real size.** Exported at the exact pixels for its format, checked at phone-thumbnail size.
+10. **Plain title.** Read only the biggest words. Do they say exactly what this is? If someone would have to guess, use the event's real name. Check every slide and story, not just the cover.
 
 ## Ministry logos (download)
 - **Good Work — Job Placement Ministry:** red circle handshake + "Good Work." in Newsreader Italic 500 with a red period; subtitle "JOB PLACEMENT MINISTRY" in Inter Tight 600 tracked 0.3em. Colors: Journey Red, Ink, Cream, Warm Gray. Brand sheet: [/brand/ministries/good-work/brand.html](/brand/ministries/good-work/brand.html)
@@ -320,6 +322,7 @@ Sunday service, September 20, 2026 (2000 px web copies; the full-size originals 
 **Version log**
 | Date | Change |
 |---|---|
+| 30 Dec 2026 | Titles say exactly what the event is, never a clever line; added to Voice and to the check before handoff (Adam, 29 Dec) |
 | 19 Sep 2026 | First decisions: one red, cream and ink, voice rules |
 | 1 Oct 2026 | Shape: corners, shadows, interface patterns |
 | 20 Nov 2026 | Discipleship Groups ministry look: Jacksonville map ground, red circle J lockup; logo and map cards (Adam) |

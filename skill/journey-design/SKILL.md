@@ -145,7 +145,8 @@ These are a short copy of `brand.md` as of 18 Nov 2026. If they ever differ, `br
 - Define insider words on first use (JC Connect, Journey Kids, Good Living Food Pantry, Good Work, The Weekly, the altar, Spirit-filled). Real stories only, with a written yes; never combine two people.
 - Never use: blessed, anointed, season of, powerful, breakthrough, intercede, "pursue God's presence," "stand in unity," "come ready to respond," or "encounter" as filler.
 - Test: if the sentence could come from any church email in the country, rewrite it.
-- On a graphic: the headline says it in one human sentence, set big, and one word or short phrase in it is red. That is the emotional beat, never "the," "and" or "of." The red is the same weight as the rest, not italic.
+- **The title says exactly what it is** (Adam, 29 Dec 2026): the biggest words are the event's real name, or the plain action or topic, never a clever line. "72 Hours of Prayer and Fasting," not "It starts Wednesday." Every graphic, story, carousel slide and caption opening. Date, start time and next step go under it.
+- On a graphic: that plain title is set big, and one word or short phrase in it is red: the words that matter most in the name, never "the," "and" or "of." The red is the same weight as the rest, not italic.
 - Never invent a statistic, quote, testimonial, name, date or Scripture reference.
 
 ## Color: white, cream, ink, one red
